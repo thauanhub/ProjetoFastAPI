@@ -1,0 +1,5 @@
+1. Quando mudar a estrutura do banco de dados, rodar esse comando:
+    alembic revision --autogenerate -m "Comentário sobre migração"
+
+2. Para utilizar a nova estrutura após a migração, rodar esse comando:
+    alembic upgrade head
